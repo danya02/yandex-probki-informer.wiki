@@ -13,13 +13,13 @@ This file contains settings for the  `*.py` programs. It's a JSON file, and it c
 - `colors` - the RGB values of the colors assumed to be red, yellow and green in the input image.
  - `red` - the RGB value of the color assumed to be red in the input image.
    - `r` - the red value of the color assumed to be red in the input image.
-   - `g` - the green value of the color assumed to be red in the input image.
-   - `b` - the blue value of the color assumed to be red in the input image.
+    - `g` - the green value of the color assumed to be red in the input image.
+    - `b` - the blue value of the color assumed to be red in the input image.
  - `green` - the RGB value of the color assumed to be green in the input image.
    - `r` - the red value of the color assumed to be green in the input image.
-   - `g` - the green value of the color assumed to be green in the input image.
-   - `b` - the blue value of the color assumed to be green in the input image.
+    - `g` - the green value of the color assumed to be green in the input image.
+    - `b` - the blue value of the color assumed to be green in the input image.
  - `yellow` - the RGB value of the color assumed to be yellow in the input image.
    - `r` - the red value of the color assumed to be yellow in the input image.
-   - `g` - the green value of the color assumed to be yellow in the input image.
-   - `b` - the blue value of the color assumed to be yellow in the input image.
+    - `g` - the green value of the color assumed to be yellow in the input image.
+    - `b` - the blue value of the color assumed to be yellow in the input image.
