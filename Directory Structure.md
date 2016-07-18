@@ -5,7 +5,7 @@ The files are:
 - [`arrow.gif`](arrow.gif.md) - the reference image of an arrow in the image downloaded, used by `acquirer.py`.
 - [`config.json`](config.json.md) - the main configuration file, contains some preset values, as well as some settings one might want to change.
 - `debug.py` - the main debugging interface: very similar to `raspi-informer.py`, but instead of updating the GPIO pins (most PCs have none), the program posts the messages to `stdout`.
-- `gpio-setup.py` - the program launched by `raspi-informer.py` in case the user forgot to choose the GPIO pins of the LEDs.
+- [`gpio-setup.py`](gpio-setup.py.md) - the program launched by `raspi-informer.py` in case the user forgot to choose the GPIO pins of the LEDs.
 - [`LICENSE`](LICENSE.md) - the contents of the GNU General Public License, under which the program is licensed.
 - `raspi-informer.py` - the program a user might want to launch most often, as it is what sets the LEDs to their appropriate states. Designed to be used on a Raspberry Pi.
 - [`README.md`](README.md.md) - the file giving the users some info on the purpose of the program as well as pointing them to this wiki.
