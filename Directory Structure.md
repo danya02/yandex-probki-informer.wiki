@@ -2,7 +2,7 @@ There are no folders in the directory tree.
 The files are:
 
 - `acquirer.py` - the script to get the status of traffic congestion.
-- `arrow.gif` - the reference image of an arrow in the image downloaded, used by `acquirer.py`.
+- [`arrow.gif`](arrow.gif.md) - the reference image of an arrow in the image downloaded, used by `acquirer.py`.
 - `config.json` - the main configuration file, contains some preset values, as well as some settings one might want to change.
 - `debug.py` - the main debugging interface: very similar to `raspi-informer.py`, but instead of updating the GPIO pins (most PCs have none), the program posts the messages to `stdout`.
 - `gpio-setup.py` - the program launched by `raspi-informer.py` in case the user forgot to choose the GPIO pins of the LEDs.
