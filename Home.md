@@ -1,4 +1,4 @@
 # Welcome to the yandex-probki-informer wiki!
-This wiki is supposed to document all the features of these several programs that are exposed to the user. It also documents all the most magical places in the code, so that you know which ones are the most likely to break if you edit them.
+This wiki documents all the features of these several programs that are exposed to the user.
 
-You were likely trying to get to the page describing [[directory structure|Directory Structure]].
+You were likely trying to get to the page describing [[directory structure|Directory Structure]] or the page with the [[development report|Development Report]].
